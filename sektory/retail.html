@@ -80,7 +80,7 @@
       "name": "Koji su minimalni zahtjevi za zamjenu legacy POS terminala?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "POS terminali stariji od 5 godina trebaju biti zamijenjeni s modelima kompatibilnima s PCI-DSS 3.2.1 ili novijom verzijom. Ako zamjena nije moguća u roku od 18 mjeseci od primjene ZKS-a (do 2027), trebate implementirati dodatne sigurnosne mjere: kriptiranje komunikacije između terminala i servera, mrežna izolacija, te vanjski nadzor. Svaki legacy terminal trebate dokumentirati sa planom zamjene."
+        "text": "POS terminali stariji od 5 godina trebaju biti zamijenjeni s modelima kompatibilnima s PCI-DSS 3.2.1 ili novijom verzijom. Ako zamjena nije moguća odmah, jer obveze ZKS-a već vrijede bez posebnog prijelaznog razdoblja, trebate implementirati dodatne sigurnosne mjere: kriptiranje komunikacije između terminala i servera, mrežna izolacija, te vanjski nadzor. Svaki legacy terminal trebate dokumentirati sa planom zamjene."
       }
     },
     {
@@ -173,7 +173,7 @@
       </div>
       <div>
         <strong style="color:var(--navy);font-size:.95rem;">Zaštita baza podataka programa vjernosti i zadržavanja kupaca</strong>
-        <p style="margin:.25rem 0 0;color:var(--gray-500);font-size:.9rem;line-height:1.6;">Baze podataka programa vjernosti često sadrže osjetljive podatke (broj kartice, kupno ponašanje, kontaktne podatke) koji se čuvaju dulje nego što je potrebno. Implementirajte automatiziranu brigu podataka nakon 3 godine neaktivnosti kupca. Šifrirajte baze podataka u mirovanju i tijekom prijenosa, kontrolirajte pristup samo autoriziranom osoblju s višestrukom autentifikacijom.</p>
+        <p style="margin:.25rem 0 0;color:var(--gray-500);font-size:.9rem;line-height:1.6;">Baze podataka programa vjernosti često sadrže osjetljive podatke (broj kartice, kupno ponašanje, kontaktne podatke) koji se čuvaju dulje nego što je potrebno. Implementirajte politiku čuvanja podataka sukladno internim pravilima. Šifrirajte baze podataka u mirovanju i tijekom prijenosa, kontrolirajte pristup samo autoriziranom osoblju s višestrukom autentifikacijom.</p>
       </div>
     </div>
     <div class="checklist-item" style="display:flex;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--gray-100);">
@@ -260,7 +260,7 @@
   <div style="padding:1.25rem 0;border-bottom:1px solid var(--gray-100);" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
     <h3 style="font-size:.97rem;color:var(--navy);margin:0 0 .5rem;" itemprop="name">Koji su minimalni zahtjevi za zamjenu legacy POS terminala?</h3>
     <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-      <p style="font-size:.9rem;color:var(--gray-600);line-height:1.6;margin:0;" itemprop="text">POS terminali stariji od 5 godina trebaju biti zamijenjeni s modelima kompatibilnima s PCI-DSS 3.2.1 ili novijom verzijom. Ako zamjena nije moguća u roku od 18 mjeseci od primjene ZKS-a (do 2027), trebate implementirati dodatne sigurnosne mjere: kriptiranje komunikacije između terminala i servera, mrežna izolacija, te vanjski nadzor. Svaki legacy terminal trebate dokumentirati sa planom zamjene.</p>
+      <p style="font-size:.9rem;color:var(--gray-600);line-height:1.6;margin:0;" itemprop="text">POS terminali stariji od 5 godina trebaju biti zamijenjeni s modelima kompatibilnima s PCI-DSS 3.2.1 ili novijom verzijom. Ako zamjena nije moguća odmah, jer obveze ZKS-a već vrijede bez posebnog prijelaznog razdoblja, trebate implementirati dodatne sigurnosne mjere: kriptiranje komunikacije između terminala i servera, mrežna izolacija, te vanjski nadzor. Svaki legacy terminal trebate dokumentirati sa planom zamjene.</p>
     </div>
   </div>
   <div style="padding:1.25rem 0;border-bottom:1px solid var(--gray-100);" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
