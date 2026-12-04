@@ -72,7 +72,7 @@
       "name": "Koja je razlika između NIS2 zahtjeva za maloprodajne lance i e-commerce u Hrvatskoj?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oba tipa poslovanja klasificirana su kao važni subjekti i imaju iste osnovne obveze: zaštita podataka kupaca, obrađivanje plaćanja prema PCI-DSS, i izvješćivanje o incidentima u roku od 24 sata. Razlika je u infrastrukturi: maloprodajne lance moraju zaštititi fizičke POS terminale u stotinama lokacija, dok e-commerce operatori trebaju zaštititi distribuirane servere i baze podataka. Oba trebaju identične procese za upravljanje dobavljačima i nadzor pristupa."
+        "text": "Oba tipa poslovanja imaju iste osnovne obveze: zaštita podataka kupaca, obrađivanje plaćanja prema PCI-DSS, i izvješćivanje o incidentima u roku od 24 sata. Razlika je u infrastrukturi: maloprodajne lance moraju zaštititi fizičke POS terminale u stotinama lokacija, dok e-commerce operatori trebaju zaštititi distribuirane servere i baze podataka. Oba trebaju identične procese za upravljanje dobavljačima i nadzor pristupa."
       }
     },
     {
@@ -80,7 +80,7 @@
       "name": "Koji su minimalni zahtjevi za zamjenu legacy POS terminala?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "POS terminali stariji od 5 godina trebaju biti zamijenjeni s modelima kompatibilnima s PCI-DSS 3.2.1 ili novijom verzijom. Ako zamjena nije moguća odmah, jer obveze ZKS-a već vrijede bez posebnog prijelaznog razdoblja, trebate implementirati dodatne sigurnosne mjere: kriptiranje komunikacije između terminala i servera, mrežna izolacija, te vanjski nadzor. Svaki legacy terminal trebate dokumentirati sa planom zamjene."
+        "text": "Ako zamjena nije moguća odmah, jer obveze ZKS-a već vrijede bez posebnog prijelaznog razdoblja, trebate implementirati dodatne sigurnosne mjere: kriptiranje komunikacije između terminala i servera, mrežna izolacija, te vanjski nadzor. Svaki legacy terminal trebate dokumentirati sa planom zamjene."
       }
     },
     {
@@ -146,7 +146,7 @@
       </div>
       <div>
         <strong style="color:var(--navy);font-size:.95rem;">Zaštita infrastrukture obrađivanja plaćanja i POS sustava</strong>
-        <p style="margin:.25rem 0 0;color:var(--gray-500);font-size:.9rem;line-height:1.6;">Svi POS terminali, čitači kartica i sustavi plaćanja moraju biti fizički i digitalno zaštićeni prema NIS2 i PCI-DSS standardima. Uključuje kriptiranje komunikacije između terminala i servera, redovito ažuriranje firmvera i izolaciju sustava plaćanja od ostalnih mreža.</p>
+        <p style="margin:.25rem 0 0;color:var(--gray-500);font-size:.9rem;line-height:1.6;">Svi POS terminali, čitači kartica i sustavi plaćanja trebaju biti fizički i digitalno zaštićeni. Uključuje kriptiranje komunikacije između terminala i servera, redovito ažuriranje firmvera i izolaciju sustava plaćanja od ostalnih mreža.</p>
       </div>
     </div>
     <div class="checklist-item" style="display:flex;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--gray-100);">
@@ -254,13 +254,13 @@
   <div style="padding:1.25rem 0;border-bottom:1px solid var(--gray-100);" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
     <h3 style="font-size:.97rem;color:var(--navy);margin:0 0 .5rem;" itemprop="name">Koja je razlika između NIS2 zahtjeva za maloprodajne lance i e-commerce u Hrvatskoj?</h3>
     <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-      <p style="font-size:.9rem;color:var(--gray-600);line-height:1.6;margin:0;" itemprop="text">Oba tipa poslovanja klasificirana su kao važni subjekti i imaju iste osnovne obveze: zaštita podataka kupaca, obrađivanje plaćanja prema PCI-DSS, i izvješćivanje o incidentima u roku od 24 sata. Razlika je u infrastrukturi: maloprodajne lance moraju zaštititi fizičke POS terminale u stotinama lokacija, dok e-commerce operatori trebaju zaštititi distribuirane servere i baze podataka. Oba trebaju identične procese za upravljanje dobavljačima i nadzor pristupa.</p>
+      <p style="font-size:.9rem;color:var(--gray-600);line-height:1.6;margin:0;" itemprop="text">Oba tipa poslovanja imaju iste osnovne obveze: zaštita podataka kupaca, obrađivanje plaćanja prema PCI-DSS, i izvješćivanje o incidentima u roku od 24 sata. Razlika je u infrastrukturi: maloprodajne lance moraju zaštititi fizičke POS terminale u stotinama lokacija, dok e-commerce operatori trebaju zaštititi distribuirane servere i baze podataka. Oba trebaju identične procese za upravljanje dobavljačima i nadzor pristupa.</p>
     </div>
   </div>
   <div style="padding:1.25rem 0;border-bottom:1px solid var(--gray-100);" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
     <h3 style="font-size:.97rem;color:var(--navy);margin:0 0 .5rem;" itemprop="name">Koji su minimalni zahtjevi za zamjenu legacy POS terminala?</h3>
     <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-      <p style="font-size:.9rem;color:var(--gray-600);line-height:1.6;margin:0;" itemprop="text">POS terminali stariji od 5 godina trebaju biti zamijenjeni s modelima kompatibilnima s PCI-DSS 3.2.1 ili novijom verzijom. Ako zamjena nije moguća odmah, jer obveze ZKS-a već vrijede bez posebnog prijelaznog razdoblja, trebate implementirati dodatne sigurnosne mjere: kriptiranje komunikacije između terminala i servera, mrežna izolacija, te vanjski nadzor. Svaki legacy terminal trebate dokumentirati sa planom zamjene.</p>
+      <p style="font-size:.9rem;color:var(--gray-600);line-height:1.6;margin:0;" itemprop="text">Ako zamjena nije moguća odmah, jer obveze ZKS-a već vrijede bez posebnog prijelaznog razdoblja, trebate implementirati dodatne sigurnosne mjere: kriptiranje komunikacije između terminala i servera, mrežna izolacija, te vanjski nadzor. Svaki legacy terminal trebate dokumentirati sa planom zamjene.</p>
     </div>
   </div>
   <div style="padding:1.25rem 0;border-bottom:1px solid var(--gray-100);" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
