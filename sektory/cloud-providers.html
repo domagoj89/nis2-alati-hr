@@ -72,7 +72,7 @@
       "name": "Koji su specifični kroki koji trebam poduzeti za usklađenost s NIS2 kao pružatelj облачnih usluga?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Trebate: (1) dokumentirati model deljene odgovornosti za sve enterprise klijente; (2) implementirati sigurnosnu osnovnu konfiguraciju za multitenantske okoline; (3) postići SOC 2 Type II i ISO 27001 certifikaciju; (4) uspostaviti notifikacijski proces s 24h rokom za SOA i 72h za detaljnu analizu; (5) uspostaviti kontrole lokalizacije podataka za EU klijente. Sve ove korake trebate dokumentirati i redovito auditirati."
+        "text": "Trebate: (1) dokumentirati model deljene odgovornosti za sve enterprise klijente; (2) implementirati sigurnosnu osnovnu konfiguraciju za multitenantske okoline; (3) postići SOC 2 Type II i ISO 27001 certifikaciju; (4) uspostaviti notifikacijski proces s 24h rokom za ranu najavu SOA i 72h rokom za obavijest o incidentu SOA; (5) uspostaviti kontrole lokalizacije podataka za EU klijente. Sve ove korake trebate dokumentirati i redovito auditirati."
       }
     },
     {
@@ -80,7 +80,7 @@
       "name": "Koja je razlika između 24-satnog i 72-satnog roka za notifikaciju prema NIS2?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "24 sata je rok za inicijalnu notifikaciju SOA kada ste osigurali da je sigurnosni incident zaista bitan za NIS2. 72 sata je detalj analiza roka u kojem trebate dati potpune informacije o incidentu vašim pogođenim klijentima, uključujući utjecaj, mjere sprječavanja i preporučene akcije. Trebate uspostaviti interni proces koji osigurava pridržavanje oba roka simultano."
+        "text": "24 sata je rok za inicijalnu notifikaciju SOA kada ste osigurali da je sigurnosni incident zaista bitan za NIS2. 72 sata je rok za detaljnu prijavu incidenta SOA, uključujući utjecaj, mjere sprječavanja i preporučene akcije. Trebate uspostaviti interni proces koji osigurava pridržavanje oba roka simultano."
       }
     },
     {
@@ -155,7 +155,7 @@
       </div>
       <div>
         <strong style="color:var(--navy);font-size:.95rem;">Notifikacija sigurnosnih incidenata u roku od 24/72 sata</strong>
-        <p style="margin:.25rem 0 0;color:var(--gray-500);font-size:.9rem;line-height:1.6;">Trebate uspostaviti formalnu proceduru za klasifikaciju i prijavu sigurnosnih incidenata prema NIS2 zahtjevima u dogovorenoj vremenskoj liniji: 24 sata za inicijalnu notifikaciju SOA, a 72 sata za detaljnu analizu klijentima. Ova procedura mora posebno identificirati incidente koji utječu na multitenantske infrastrukture i osigurati brzu notifikaciju svih pogođenih klijenata bez odgode.</p>
+        <p style="margin:.25rem 0 0;color:var(--gray-500);font-size:.9rem;line-height:1.6;">Trebate uspostaviti formalnu proceduru za klasifikaciju i prijavu sigurnosnih incidenata prema NIS2 zahtjevima u dogovorenoj vremenskoj liniji: 24 sata za inicijalnu notifikaciju SOA, a 72 sata za obavijest o incidentu SOA. Ova procedura mora posebno identificirati incidente koji utječu na multitenantske infrastrukture i osigurati brzu notifikaciju svih pogođenih klijenata bez odgode.</p>
       </div>
     </div>
     <div class="checklist-item" style="display:flex;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--gray-100);">
@@ -201,7 +201,7 @@
   <ul style="list-style:none;padding:0;margin:0;border-top:1px solid var(--gray-100);">
     
     <li style="padding:.5rem 0;color:var(--gray-600);font-size:.93rem;border-bottom:1px solid var(--gray-100);line-height:1.55;">
-      <span style="color:#dc2626;margin-right:.5rem;">✗</span>Nepostojanje formalnog NIS2-specifičnog procesa klasifikacije incidenata odvojena od općih sigurnosnih incidenata, što dovodi do neusklađenosti s zahtjevom za 24h/72h notifikacijom SOA i klijentima.
+      <span style="color:#dc2626;margin-right:.5rem;">✗</span>Nepostojanje formalnog NIS2-specifičnog procesa klasifikacije incidenata odvojena od općih sigurnosnih incidenata, što dovodi do neusklađenosti s zahtjevom za 24h/72h notifikacijom SOA.
     </li>
     <li style="padding:.5rem 0;color:var(--gray-600);font-size:.93rem;border-bottom:1px solid var(--gray-100);line-height:1.55;">
       <span style="color:#dc2626;margin-right:.5rem;">✗</span>Notifikacijske SLA za klijente nisu usklađene sa NIS2 zahtjevima od 24 sata za inicijalnu notifikaciju, često se koriste starije 30-dnevne ili neprecizne vremenskih prozora.
@@ -255,13 +255,13 @@
   <div style="padding:1.25rem 0;border-bottom:1px solid var(--gray-100);" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
     <h3 style="font-size:.97rem;color:var(--navy);margin:0 0 .5rem;" itemprop="name">Koji su specifični kroki koji trebam poduzeti za usklađenost s NIS2 kao pružatelj облачnih usluga?</h3>
     <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-      <p style="font-size:.9rem;color:var(--gray-600);line-height:1.6;margin:0;" itemprop="text">Trebate: (1) dokumentirati model deljene odgovornosti za sve enterprise klijente; (2) implementirati sigurnosnu osnovnu konfiguraciju za multitenantske okoline; (3) postići SOC 2 Type II i ISO 27001 certifikaciju; (4) uspostaviti notifikacijski proces s 24h rokom za SOA i 72h za detaljnu analizu; (5) uspostaviti kontrole lokalizacije podataka za EU klijente. Sve ove korake trebate dokumentirati i redovito auditirati.</p>
+      <p style="font-size:.9rem;color:var(--gray-600);line-height:1.6;margin:0;" itemprop="text">Trebate: (1) dokumentirati model deljene odgovornosti za sve enterprise klijente; (2) implementirati sigurnosnu osnovnu konfiguraciju za multitenantske okoline; (3) postići SOC 2 Type II i ISO 27001 certifikaciju; (4) uspostaviti notifikacijski proces s 24h rokom za ranu najavu SOA i 72h rokom za obavijest o incidentu SOA; (5) uspostaviti kontrole lokalizacije podataka za EU klijente. Sve ove korake trebate dokumentirati i redovito auditirati.</p>
     </div>
   </div>
   <div style="padding:1.25rem 0;border-bottom:1px solid var(--gray-100);" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
     <h3 style="font-size:.97rem;color:var(--navy);margin:0 0 .5rem;" itemprop="name">Koja je razlika između 24-satnog i 72-satnog roka za notifikaciju prema NIS2?</h3>
     <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-      <p style="font-size:.9rem;color:var(--gray-600);line-height:1.6;margin:0;" itemprop="text">24 sata je rok za inicijalnu notifikaciju SOA kada ste osigurali da je sigurnosni incident zaista bitan za NIS2. 72 sata je detalj analiza roka u kojem trebate dati potpune informacije o incidentu vašim pogođenim klijentima, uključujući utjecaj, mjere sprječavanja i preporučene akcije. Trebate uspostaviti interni proces koji osigurava pridržavanje oba roka simultano.</p>
+      <p style="font-size:.9rem;color:var(--gray-600);line-height:1.6;margin:0;" itemprop="text">24 sata je rok za inicijalnu notifikaciju SOA kada ste osigurali da je sigurnosni incident zaista bitan za NIS2. 72 sata je rok za detaljnu prijavu incidenta SOA, uključujući utjecaj, mjere sprječavanja i preporučene akcije. Trebate uspostaviti interni proces koji osigurava pridržavanje oba roka simultano.</p>
     </div>
   </div>
   <div style="padding:1.25rem 0;border-bottom:1px solid var(--gray-100);" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
