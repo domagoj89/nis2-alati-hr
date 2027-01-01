@@ -72,7 +72,7 @@
       "name": "Što se smatra incidenctom koji trebam izvijestiti SOA-u u roku od 24 sata?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Incident je neovlašteni pristup, brisanje, ili izmjena medicinske dokumentacije ili DICOM podataka; kvar sustava za raspored koji je trajao više od 2 sata i sprječavao zakazivanje pacijenata; ili phishing napad kojem je pao bar jedan zaposlenikov login. Ako ste u sumnji, javite — manji incident je bolje javiti nego riskirati kaznu."
+        "text": "Incident je neovlašteni pristup, brisanje, ili izmjena medicinske dokumentacije ili DICOM podataka; kvar sustava za raspored koji je sprječavao zakazivanje pacijenata; ili phishing napad kojem je pao bar jedan zaposlenikov login. Ako ste u sumnji, javite — manji incident je bolje javiti nego riskirati kaznu."
       }
     },
     {
@@ -80,7 +80,7 @@
       "name": "Koja je razlika između NIS2 izvještavanja i GDPR izvještavanja za istu krizu podataka?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "NIS2 izvještaj ide SOA-u i nacionalnom CERT-u u roku od 24 sata i fokusira se na tehnički aspekt incidenta (što se dogodilo, kako ste reagirali). GDPR izvještaj ide AZOP-u u roku od 72 sata i fokusira se na prava i zaštitu pacijenata (koliko pacijenata je zahvaćeno, kako su obavijesteni). Oba izvještaja trebate podnijeti za isti incident, ali sa različitim detaljima."
+        "text": "NIS2 izvještaj ide SOA-u i nacionalnom CERT-u: rano upozorenje u roku od 24 sata, a puna prijava incidenta u roku od 72 sata, s fokusom na tehnički aspekt incidenta (što se dogodilo, kako ste reagirali). GDPR izvještaj ide AZOP-u u roku od 72 sata i fokusira se na prava i zaštitu pacijenata (koliko pacijenata je zahvaćeno, kako su obavijesteni). Oba izvještaja trebate podnijeti za isti incident, ali sa različitim detaljima."
       }
     },
     {
@@ -131,7 +131,7 @@
 <!-- WHO QUALIFIES -->
 <div class="container--narrow" style="padding:2.5rem 1.25rem 0;">
   <div style="background:var(--gray-50);border-left:4px solid var(--navy);border-radius:0 8px 8px 0;padding:1.25rem 1.5rem;">
-    <p style="font-size:.95rem;color:var(--navy-dark);line-height:1.65;margin:0;">Dentalnim klinikama, specijalističkim ordinacijama i mrežama s najmanje 50 zaposlenika obaveza je primjena NIS2. Ova klasifikacija vrijedi ako ordinacija primjenjuje digitalni sustav za upravljanje pacijentima, digitalizaciju medicinske dokumentacije, ili upravljanje slikovnim podacima (DICOM, RTG, CT). Neovisno o broju zaposlenika, svaka ordinacija koja rukuje zdravstvenim podacima u digitalnom obliku mora ispuniti standarde.</p>
+    <p style="font-size:.95rem;color:var(--navy-dark);line-height:1.65;margin:0;">Dentalnim klinikama, specijalističkim ordinacijama i mrežama s najmanje 50 zaposlenika obaveza je primjena NIS2. Ova klasifikacija vrijedi ako ordinacija primjenjuje digitalni sustav za upravljanje pacijentima, digitalizaciju medicinske dokumentacije, ili upravljanje slikovnim podacima (DICOM, RTG, CT).</p>
   </div>
 </div>
 
@@ -155,7 +155,7 @@
       </div>
       <div>
         <strong style="color:var(--navy);font-size:.95rem;">Planiranje i testiranje obaveze povrata podataka pacijenata</strong>
-        <p style="margin:.25rem 0 0;color:var(--gray-500);font-size:.9rem;line-height:1.6;">Morate imati potvrđeni plan sigurnosne kopije koji se redovito testira. Sigurnosne kopije podataka pacijenata trebaju biti pohranjene izvan lokacije, enkriptirane, i dostupne u maksimalno 4 sata od incidenta. Razvijte pisanu proceduru za povrat iz kopija, odredite koordinatora koji je odgovoran, i dokumentirajte sve testove. Ako sustav bude zaražen ransomware-om, trebate moći vratiti sve podatke bez plaćanja otkupa.</p>
+        <p style="margin:.25rem 0 0;color:var(--gray-500);font-size:.9rem;line-height:1.6;">Morate imati potvrđeni plan sigurnosne kopije koji se redovito testira. Sigurnosne kopije podataka pacijenata trebaju biti pohranjene izvan lokacije, enkriptirane, a vrijeme i točka oporavka (RTO/RPO) trebaju biti definirani na temelju procjene rizika i kritičnosti sustava. Razvijte pisanu proceduru za povrat iz kopija, odredite koordinatora koji je odgovoran, i dokumentirajte sve testove. Ako sustav bude zaražen ransomware-om, trebate moći vratiti sve podatke bez plaćanja otkupa.</p>
       </div>
     </div>
     <div class="checklist-item" style="display:flex;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--gray-100);">
@@ -164,7 +164,7 @@
       </div>
       <div>
         <strong style="color:var(--navy);font-size:.95rem;">Izvještavanje incidenta vezanog uz podatke pacijenata nadležnoj vlasti</strong>
-        <p style="margin:.25rem 0 0;color:var(--gray-500);font-size:.9rem;line-height:1.6;">Ako dođe do kibernetičkog incidenta koji utječe na sustav raspored pacijenata, medicinsku dokumentaciju ili pristup zdravstvenim podacima, trebate izvijestiti Sigurnosno-obavještajnu agenciju (SOA) i nacionalni CERT u roku od 24 sata. Ako incident uključuje osobne podatke pacijenata, trebate obavijestiti i AZOP u roku od 72 sata. Izvještaj mora sadržavati: tip incidenta, broj zahvaćenih pacijenata, mjere koje ste poduzeli, i kontakt osobe za komunikaciju. Dokumentirajte sve korake kako biste izbjegili kazne.</p>
+        <p style="margin:.25rem 0 0;color:var(--gray-500);font-size:.9rem;line-height:1.6;">Ako dođe do kibernetičkog incidenta koji utječe na sustav raspored pacijenata, medicinsku dokumentaciju ili pristup zdravstvenim podacima, trebate poslati rano upozorenje Sigurnosno-obavještajnoj agenciji (SOA) i nacionalnom CERT-u u roku od 24 sata, a izvješće o incidentu u roku od 72 sata. Ako incident uključuje osobne podatke pacijenata, trebate obavijestiti i AZOP u roku od 72 sata. Izvještaj mora sadržavati: tip incidenta, broj zahvaćenih pacijenata, mjere koje ste poduzeli, i kontakt osobe za komunikaciju. Dokumentirajte sve korake kako biste izbjegili kazne.</p>
       </div>
     </div>
     <div class="checklist-item" style="display:flex;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--gray-100);">
@@ -255,13 +255,13 @@
   <div style="padding:1.25rem 0;border-bottom:1px solid var(--gray-100);" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
     <h3 style="font-size:.97rem;color:var(--navy);margin:0 0 .5rem;" itemprop="name">Što se smatra incidenctom koji trebam izvijestiti SOA-u u roku od 24 sata?</h3>
     <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-      <p style="font-size:.9rem;color:var(--gray-600);line-height:1.6;margin:0;" itemprop="text">Incident je neovlašteni pristup, brisanje, ili izmjena medicinske dokumentacije ili DICOM podataka; kvar sustava za raspored koji je trajao više od 2 sata i sprječavao zakazivanje pacijenata; ili phishing napad kojem je pao bar jedan zaposlenikov login. Ako ste u sumnji, javite — manji incident je bolje javiti nego riskirati kaznu.</p>
+      <p style="font-size:.9rem;color:var(--gray-600);line-height:1.6;margin:0;" itemprop="text">Incident je neovlašteni pristup, brisanje, ili izmjena medicinske dokumentacije ili DICOM podataka; kvar sustava za raspored koji je sprječavao zakazivanje pacijenata; ili phishing napad kojem je pao bar jedan zaposlenikov login. Ako ste u sumnji, javite — manji incident je bolje javiti nego riskirati kaznu.</p>
     </div>
   </div>
   <div style="padding:1.25rem 0;border-bottom:1px solid var(--gray-100);" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
     <h3 style="font-size:.97rem;color:var(--navy);margin:0 0 .5rem;" itemprop="name">Koja je razlika između NIS2 izvještavanja i GDPR izvještavanja za istu krizu podataka?</h3>
     <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-      <p style="font-size:.9rem;color:var(--gray-600);line-height:1.6;margin:0;" itemprop="text">NIS2 izvještaj ide SOA-u i nacionalnom CERT-u u roku od 24 sata i fokusira se na tehnički aspekt incidenta (što se dogodilo, kako ste reagirali). GDPR izvještaj ide AZOP-u u roku od 72 sata i fokusira se na prava i zaštitu pacijenata (koliko pacijenata je zahvaćeno, kako su obavijesteni). Oba izvještaja trebate podnijeti za isti incident, ali sa različitim detaljima.</p>
+      <p style="font-size:.9rem;color:var(--gray-600);line-height:1.6;margin:0;" itemprop="text">NIS2 izvještaj ide SOA-u i nacionalnom CERT-u: rano upozorenje u roku od 24 sata, a puna prijava incidenta u roku od 72 sata, s fokusom na tehnički aspekt incidenta (što se dogodilo, kako ste reagirali). GDPR izvještaj ide AZOP-u u roku od 72 sata i fokusira se na prava i zaštitu pacijenata (koliko pacijenata je zahvaćeno, kako su obavijesteni). Oba izvještaja trebate podnijeti za isti incident, ali sa različitim detaljima.</p>
     </div>
   </div>
   <div style="padding:1.25rem 0;border-bottom:1px solid var(--gray-100);" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
